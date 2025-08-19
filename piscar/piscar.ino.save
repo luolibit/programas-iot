@@ -1,0 +1,10 @@
+void setup(){
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+void loop(){
+  digitalWrite(LED_BUILDIN, HIGH);
+  delay(1000);
+  digitalWrite(LED_BUILDIN, LOW);
+  delay(1000);
+}
